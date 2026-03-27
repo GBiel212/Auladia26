@@ -1,0 +1,8 @@
+C:\Users\aluno\source\repos\pl1\pl1\bin\Debug\pl1.exe.config
+C:\Users\aluno\source\repos\pl1\pl1\bin\Debug\pl1.exe
+C:\Users\aluno\source\repos\pl1\pl1\bin\Debug\pl1.pdb
+C:\Users\aluno\source\repos\pl1\pl1\obj\Debug\pl1.csproj.AssemblyReference.cache
+C:\Users\aluno\source\repos\pl1\pl1\obj\Debug\pl1.csproj.CoreCompileInputs.cache
+C:\Users\aluno\source\repos\pl1\pl1\obj\Debug\pl1.exe
+C:\Users\aluno\source\repos\pl1\pl1\obj\Debug\pl1.pdb
+C:\Users\aluno\source\repos\pl1\pl1\obj\Debug\pl1.exe.config
